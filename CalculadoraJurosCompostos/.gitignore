@@ -1,0 +1,49 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+
+# Local SDK configuration
+local.properties
+
+# Build outputs
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# APK / AAB artifacts
+*.apk
+*.aab
+*.ap_
+
+# Signing files and local secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Native / profiling artifacts
+*.hprof
+*.prof
+
+# Generated local history and temp files
+*.orig
+*.tmp
+*.swp
+*.swo

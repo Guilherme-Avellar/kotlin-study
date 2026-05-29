@@ -1,0 +1,30 @@
+package com.example.calculadorajuroscompostos
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.ui.Modifier
+import com.example.calculadorajuroscompostos.juros.JurosScreen
+import com.example.calculadorajuroscompostos.juros.JurosScreenViewModel
+import com.example.calculadorajuroscompostos.ui.theme.CalculadoraDeJurosCompostosTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            CalculadoraDeJurosCompostosTheme() {
+                // A surface container using the 'background' color from the theme
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                ) {
+                    JurosScreen(JurosScreenViewModel())
+                // repare no (), instancia ao mesmo tempo que passa como parâmetro
+                }
+            }
+        }
+    }
+}
