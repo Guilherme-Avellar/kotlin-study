@@ -113,6 +113,11 @@ class MainActivity : ComponentActivity() {
                             PedidosScreen(navController, it.arguments?.getString("numero")!!)
 
                         }
+                        composable (
+                            route = "calculadora"
+                        ) {
+                            CalculadoraScreen(navController)
+                        }
                     }
                 }
             }
