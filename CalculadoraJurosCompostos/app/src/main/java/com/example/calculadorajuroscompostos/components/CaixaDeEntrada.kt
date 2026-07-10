@@ -18,10 +18,14 @@ fun CaixaDeEntrada(
     modifier: Modifier,
     keyboardType: KeyboardType,
     atualizarValor: (String) -> Unit
+    // recebe uma função anônima, segue o padão: (tipos de entrada) -> tipo de saída
+    // - (String) → recebe um argumento do tipo String
+    // - -> → "produz / retorna"
+    // - Unit → equivalente ao void de Java/C, ou seja, não retorna nada.
 ) {
     OutlinedTextField(
         value = value,
-        onValueChange = atualizarValor,
+        onValueChange = atualizarValor, // função passada sendo usada aqui.
         modifier = modifier
             .fillMaxWidth()
             .padding(top = 16.dp),

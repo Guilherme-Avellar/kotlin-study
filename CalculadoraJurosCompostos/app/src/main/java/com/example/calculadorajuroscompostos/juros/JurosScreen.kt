@@ -32,7 +32,7 @@ import com.example.calculadorajuroscompostos.components.CardResultado
 @Composable
 fun JurosScreen(jurosScreenViewModel: JurosScreenViewModel) {
 
-    //var capital by remember { mutableStateOf("") }
+    //jeito antigo: var capital by remember { mutableStateOf("") }
     val capital by jurosScreenViewModel.capital.observeAsState(initial = "")
     val taxa by jurosScreenViewModel.taxa.observeAsState(initial = "")
     val tempo by jurosScreenViewModel.tempo.observeAsState(initial = "")
@@ -74,8 +74,13 @@ fun JurosScreen(jurosScreenViewModel: JurosScreenViewModel) {
                         atualizarValor = {
                             jurosScreenViewModel.onCapitalChanged(it)
                         }
-                        // passa uma função anônima para o parâmetro atualizarValor. "it" é o
-                        // retorno do uso dela no arquivo e função "CaixaDeEntrada"
+                        // passa uma função anônima para o parâmetro atualizarValor. "it" é uma
+                        // abreviação de lâmbda, usado quando só se possui um parâmetro a ser
+                        // passado, nesse caso é o texto que está sendo digitado, sem o it ficaria
+                        // algo como:
+                        // atualizarValor = { novoTexto ->
+                        //     jurosScreenViewModel.onCapitalChanged(novoTexto)
+                        // }
                     )
                     CaixaDeEntrada(
                         value = taxa,
