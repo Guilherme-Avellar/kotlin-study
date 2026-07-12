@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Tradução das strings que estão como padrão. Precisa ter as mesmas tags -->
+<resources>
+    <string name="app_name">CalculadoraIMC</string>
+    <string name="login">Entrar</string>
+    <string name="subtitle">Por favor, digite suas informações</string>
+    <string name="email">Digite seu e-mail</string>
+    <string name="password">Digite sua senha</string>
+    <string name="enter">Entrar</string>
+</resources>

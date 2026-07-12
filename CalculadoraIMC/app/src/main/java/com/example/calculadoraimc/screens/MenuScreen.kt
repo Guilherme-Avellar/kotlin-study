@@ -70,7 +70,7 @@ fun MenuScreen(navController: NavController) {
                 colors = ButtonDefaults.buttonColors(Color.White),
                 modifier = Modifier.size(width = 200.dp, height = 48.dp)
             ) {
-                Text(text = "Sair", fontSize = 20.sp, color = Color.Blue)
+                Text(text = "Login", fontSize = 20.sp, color = Color.Blue)
             }
         }
     }

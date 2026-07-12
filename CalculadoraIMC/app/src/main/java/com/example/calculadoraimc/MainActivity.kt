@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
                     val navController = rememberNavController()
                     NavHost(
                         navController = navController,
-                        startDestination = "login",
+                        startDestination = "menu",
                         // para fazer as animações de mudança de tela
                         enterTransition = { EnterTransition.None },
                         exitTransition = { ExitTransition.None }
