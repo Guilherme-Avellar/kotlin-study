@@ -72,6 +72,14 @@ fun MenuScreen(navController: NavController) {
             ) {
                 Text(text = "Login", fontSize = 20.sp, color = Color.Blue)
             }
+            Spacer(modifier = Modifier.height(16.dp))
+            Button(
+                onClick = { navController.navigate("registros") },
+                colors = ButtonDefaults.buttonColors(Color.White),
+                modifier = Modifier.size(width = 200.dp, height = 48.dp)
+            ) {
+                Text(text = "Registros", fontSize = 20.sp, color = Color.Blue)
+            }
         }
     }
 }

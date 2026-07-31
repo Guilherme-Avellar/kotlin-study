@@ -118,6 +118,13 @@ class MainActivity : ComponentActivity() {
                         ) {
                             CalculadoraScreen(navController)
                         }
+
+                        // exemplo de armazenamento usando kotlin
+                        composable (
+                            route = "registros"
+                        ) {
+                            RegistrosScreen(navController)
+                        }
                     }
                 }
             }
